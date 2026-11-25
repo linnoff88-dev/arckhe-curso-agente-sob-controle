@@ -1,9 +1,9 @@
 # Agente sob controle v6.2 — currículo
 
 Formato: `formato-curso-v6` (6.2), perfil iniciante (sem `perfil: tecnico`), com `modulos`. Só PT.
-Regra do dono (28/09/2026): **não citar fontes, autores nem vídeos de terceiros**. Base: `~/projetos/agente-sob-controle/CONTEUDO.md`.
+Regra do dono (28/09/2026): **nêo citar fontes, autores nem vídeos de terceiros**. Base: `~/projetos/agente-sob-controle/CONTEUDO.md`.
 
-## Passo 0 — descoberta (definido sem entrevista: o Nei pediu execução direta)
+## Passo 0 — descoberta (definido sem entrevista: o Nei pediu execuçêo direta)
 
 1. **Aluno:** dono de pequeno negócio ou profissional liberal, 30+, que já usa um chat de IA e começa a ouvir falar
    em "agentes" que mandam e-mail, mexem em planilha, agenda e pagamento. Quer usar sem se queimar.
@@ -30,4 +30,4 @@ Regra do dono (28/09/2026): **não citar fontes, autores nem vídeos de terceiro
 | 5 · Assumir o resultado | 6 | Funcionou? Estava sob controle? | montar a planilha completa com métrica e dono | tarefa: planilha em 4 blocos |
 
 Nomes fixos (um por conceito): **assistente** (chat que responde), **agente** (assistente que age com ferramentas),
-**acesso**, **aprovação**, **registro**, **botão de desligar**, **ordem escondida**, **métrica**, **valor de hoje**, **meta**.
+**acesso**, **aprovaçêo**, **registro**, **botêo de desligar**, **ordem escondida**, **métrica**, **valor de hoje**, **meta**.

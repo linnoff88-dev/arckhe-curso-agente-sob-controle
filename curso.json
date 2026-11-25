@@ -1,19 +1,19 @@
 {
   "id": "agsc62",
-  "titulo": "Agente sob controle v6.2 â€” Use agentes de IA sem se queimar",
+  "titulo": "Agente sob controle v6.2 ê¢â¬â Use agentes de IA sem se queimar",
   "titulo_html": "Agente de IA, mas <em>sob controle</em>",
   "curso_curto": "Agente sob controle v6.2",
-  "kicker": "Agente sob controle v6.2 Â· 5 mÃ³dulos Â· aulas de uns 15 minutos",
-  "lead": "Escolha o problema certo, decida o que o agente pode tocar, feche as portas que quase ninguÃ©m vÃª e meÃ§a se deu certo. VocÃª sai com a ficha do agente pronta para o seu negÃ³cio.",
+  "kicker": "Agente sob controle v6.2 êÂ· 5 mêÂ³dulos êÂ· aulas de uns 15 minutos",
+  "lead": "Escolha o problema certo, decida o que o agente pode tocar, feche as portas que quase ninguêÂ©m vêÂª e meêÂ§a se deu certo. VocêÂª sai com a ficha do agente pronta para o seu negêÂ³cio.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "A dona de uma clÃ­nica e um contador revisam juntos uma lista impressa, com uma caneta, ao lado de um notebook aberto.",
-  "rodape": "Agente sob controle v6.2 Â· ARCKHÉ AI Â· <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "A dona de uma clêÂ­nica e um contador revisam juntos uma lista impressa, com uma caneta, ao lado de um notebook aberto.",
+  "rodape": "Agente sob controle v6.2 êÂ· ARCKHê AI êÂ· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "modulos": [
-    { "titulo": "MÃ³dulo 1 Â· Por que agora", "resumo": "O assistente que responde virou agente que age.", "aulas": [1] },
-    { "titulo": "MÃ³dulo 2 Â· Achar a dor", "resumo": "Automatizar o que realmente custa dinheiro.", "aulas": [2] },
-    { "titulo": "MÃ³dulo 3 Â· Controlar o sistema", "resumo": "O que ele lÃª, muda, envia e quem desliga.", "aulas": [3] },
-    { "titulo": "MÃ³dulo 4 Â· O que quase ninguÃ©m conta", "resumo": "Ordens escondidas, senhas, extensÃµes, gasto e dados de clientes.", "aulas": [4, 5] },
-    { "titulo": "MÃ³dulo 5 Â· Assumir o resultado", "resumo": "MÃ©trica, dono e a ficha do agente completa.", "aulas": [6] }
+    { "titulo": "MêÂ³dulo 1 êÂ· Por que agora", "resumo": "O assistente que responde virou agente que age.", "aulas": [1] },
+    { "titulo": "MêÂ³dulo 2 êÂ· Achar a dor", "resumo": "Automatizar o que realmente custa dinheiro.", "aulas": [2] },
+    { "titulo": "MêÂ³dulo 3 êÂ· Controlar o sistema", "resumo": "O que ele lêÂª, muda, envia e quem desliga.", "aulas": [3] },
+    { "titulo": "MêÂ³dulo 4 êÂ· O que quase ninguêÂ©m conta", "resumo": "Ordens escondidas, senhas, extensêÂµes, gasto e dados de clientes.", "aulas": [4, 5] },
+    { "titulo": "MêÂ³dulo 5 êÂ· Assumir o resultado", "resumo": "MêÂ©trica, dono e a ficha do agente completa.", "aulas": [6] }
   ]
 }
