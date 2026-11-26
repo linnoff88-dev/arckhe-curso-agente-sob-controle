@@ -1,5 +1,5 @@
 #!/bin/bash
-# Cenas do curso via flux2-klein local (inemaimg). Sem API externa.
+# Cenas do curso via flux2-klein local (ARCKHÉimg). Sem API externa.
 G=~/.claude/skills/formato-curso-v6/scripts/gerar-cena.py
 D=~/projetos/curso-agente-sob-controle/assets/img
 g(){ python3 $G "$D/$1.webp" "$2" --gerador flux --seed ${3:-7}; }
