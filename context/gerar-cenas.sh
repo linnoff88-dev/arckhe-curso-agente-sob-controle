@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cenas do curso via flux2-klein local (ARCKHÉimg). Sem API externa.
 G=~/.claude/skills/formato-curso-v6/scripts/gerar-cena.py
-D=~/projetos/curso-agente-sob-controle/assets/img
+D=~/projetos/arckhe-curso-agente-sob-controle/assets/img
 g(){ python3 $G "$D/$1.webp" "$2" --gerador flux --seed ${3:-7}; }
 g trilha "A Brazilian woman in her 40s who owns a small aesthetics clinic and a Brazilian male accountant in his 50s sit at a small office table reviewing a printed checklist together with a pen, an open laptop with a blurred screen beside them, warm afternoon light"
 g aula-1 "A Brazilian male accountant in his 50s at his office desk pauses with his hand raised above the laptop keyboard, looking carefully at the blurred screen before approving something, stacks of client folders around him"
