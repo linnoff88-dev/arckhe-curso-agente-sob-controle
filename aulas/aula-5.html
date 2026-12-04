@@ -1,83 +1,55 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <section class="view" id="v-aula-5" data-aula="5" data-tempo="15min">
 <div class="aula">
 <header class="a-hero">
   <p class="kicker">Aula 5 de 6</p>
-  <h1>Quatro portas que <em>quase ninguêÂ©m fecha</em></h1>
-  <figure class="cena"><img src="assets/img/aula-5.webp" width="1280" height="720" alt="Um contador guarda pastas de clientes numa caixa de madeira com tampa sobre a mesa do escritêÂ³rio, ao lado de um notebook aberto."></figure>
-  <p class="promise">VocêÂª consegue fechar, no seu prêÂ³prio uso de IA, quatro portas: senhas no chat, extensêÂµes desconhecidas, gasto sem teto e dados de clientes.</p>
-  <p class="why">A maior parte dos problemas nêÂ£o vem de um ataque sofisticado. Vem de uma senha colada no chat, de uma extensêÂ£o aceita sem ler ou de uma conta sem limite.</p>
+  <h1>Quatro portas que <em>quase ninguém fecha</em></h1>
+  <figure class="cena"><img src="assets/img/aula-5.webp" width="1280" height="720" alt="Um contador guarda pastas de clientes numa caixa de madeira com tampa sobre a mesa do escritório, ao lado de um notebook aberto."></figure>
+  <p class="promise">Você consegue fechar, no seu próprio uso de IA, quatro portas: senhas no chat, extensões desconhecidas, gasto sem teto e dados de clientes.</p>
+  <p class="why">A maior parte dos problemas não vem de um ataque sofisticado. Vem de uma senha colada no chat, de uma extensão aceita sem ler ou de uma conta sem limite.</p>
   <div class="em1min">
     <p class="k">Em 1 minuto</p>
     <ol>
       <li>Senha nunca entra na conversa.</li>
-      <li>ExtensêÂ£o de terceiros age com as suas permissêÂµes.</li>
-      <li>Todo gasto tem teto, e dado de cliente vai sêÂ³ o necessêÂ¡rio.</li>
+      <li>Extensão de terceiros age com as suas permissões.</li>
+      <li>Todo gasto tem teto, e dado de cliente vai só o necessário.</li>
     </ol>
   </div>
 </header>
 
 <section class="step" data-kind="aplicacao">
-  <h2><span class="n">1</span>Senha nêÂ£o entra na conversa</h2>
-  <p>Tudo o que vocêÂª escreve no chat fica guardado no histêÂ³rico. Um agente tambêÂ©m pode ler os arquivos da pasta a que estêÂ¡ ligado. Senha colada ali passa a morar ali.</p>
+  <h2><span class="n">1</span>Senha não entra na conversa</h2>
+  <p>Tudo o que você escreve no chat fica guardado no histórico. Um agente também pode ler os arquivos da pasta a que está ligado. Senha colada ali passa a morar ali.</p>
   <p data-ex="contador">O Marcos quase colou a senha do portal de notas fiscais para o agente emitir uma nota. Trocou o pedido a tempo.</p>
   <figure class="largo">
     <div class="tela">
       <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA</span></div>
       <div class="tela-caso" data-rotulo="Com a senha">
         <div class="tela-body">
-          <p class="msg eu"><span class="quem">VocêÂª</span>Entre no portal de notas com o meu usuêÂ¡rio e a senha [senha colada aqui] e emita a nota do cliente.</p>
+          <p class="msg eu"><span class="quem">Você</span>Entre no portal de notas com o meu usuário e a senha [senha colada aqui] e emita a nota do cliente.</p>
         </div>
-        <p class="tela-nota ruim">A senha fica no histêÂ³rico da conversa, ao alcance de quem abrir.</p>
+        <p class="tela-nota ruim">A senha fica no histórico da conversa, ao alcance de quem abrir.</p>
       </div>
       <div class="tela-caso" data-rotulo="Sem a senha">
         <div class="tela-body">
-          <p class="msg eu"><span class="quem">VocêÂª</span>Eu entro no portal de notas. Me dêÂª o passo a passo para emitir a nota deste cliente, com os dados abaixo.</p>
-          <p class="msg ia ok"><span class="quem">IA</span>Depois de entrar, siga estes passos. 1. Abra "Emitir nota"ê¢â¬Â¦</p>
+          <p class="msg eu"><span class="quem">Você</span>Eu entro no portal de notas. Me dê o passo a passo para emitir a nota deste cliente, com os dados abaixo.</p>
+          <p class="msg ia ok"><span class="quem">IA</span>Depois de entrar, siga estes passos. 1. Abra "Emitir nota"…</p>
         </div>
-        <p class="tela-nota bom">A IA ajuda do mesmo jeito. Quem digita a senha êÂ© vocêÂª.</p>
+        <p class="tela-nota bom">A IA ajuda do mesmo jeito. Quem digita a senha é você.</p>
       </div>
     </div>
-    <figcaption><b>Clique ou toque nos dois botêÂµes</b>: o resultado êÂ© o mesmo, o risco nêÂ£o.</figcaption>
+    <figcaption><b>Clique ou toque nos dois botões</b>: o resultado é o mesmo, o risco não.</figcaption>
   </figure>
 </section>
 
 <section class="step" data-kind="aplicacao">
-  <h2><span class="n">2</span>ExtensêÂ£o de terceiros age em seu nome</h2>
-  <p>Uma <span class="gterm" data-def="um pequeno programa de outra empresa que vocêÂª acrescenta ao navegador ou ao aplicativo de IA para ganhar uma funêÂ§êÂ£o. No navegador do computador, fica no êÂ­cone de peêÂ§a de quebra-cabeêÂ§a, junto da barra de endereêÂ§o. Ex.: um resumidor de PDF na clêÂ­nica, um leitor de notas fiscais no escritêÂ³rio.">extensêÂ£o</span> trabalha com as permissêÂµes que vocêÂª dêÂ¡. Antes de aceitar, leia o que ela pede e compare com o que ela promete fazer.</p>
-  <p data-ex="dona de clêÂ­nica">A Renata achou uma extensêÂ£o que prometia "resumir PDFs". Na hora de ativar, apareceu esta lista.</p>
+  <h2><span class="n">2</span>Extensão de terceiros age em seu nome</h2>
+  <p>Uma <span class="gterm" data-def="um pequeno programa de outra empresa que você acrescenta ao navegador ou ao aplicativo de IA para ganhar uma função. No navegador do computador, fica no ícone de peça de quebra-cabeça, junto da barra de endereço. Ex.: um resumidor de PDF na clínica, um leitor de notas fiscais no escritório.">extensão</span> trabalha com as permissões que você dá. Antes de aceitar, leia o que ela pede e compare com o que ela promete fazer.</p>
+  <p data-ex="dona de clínica">A Renata achou uma extensão que prometia "resumir PDFs". Na hora de ativar, apareceu esta lista.</p>
   <figure class="largo">
     <div class="janela">
       <div class="tela-top"><i></i><i></i><i></i><span>Resumidor de PDF quer acesso a</span></div>
       <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Ler os arquivos que vocêÂª abrir</div>
+        <div class="item doc"><span class="pin">1</span> Ler os arquivos que você abrir</div>
         <div class="item doc"><span class="pin">2</span> Ler e enviar e-mails em seu nome</div>
         <div class="item doc"><span class="pin">3</span> Ver e mudar a sua agenda</div>
         <div class="item botao">Permitir</div>
@@ -85,34 +57,34 @@
     </div>
     <ol class="passos">
       <li><span class="pin">1</span><span>Combina com a promessa: resumir precisa ler.</span></li>
-      <li><span class="pin">2</span><span>NêÂ£o combina. Resumir PDF nêÂ£o precisa enviar e-mail.</span></li>
-      <li><span class="pin">3</span><span>NêÂ£o combina. Pedido a mais êÂ© motivo para recusar.</span></li>
+      <li><span class="pin">2</span><span>Não combina. Resumir PDF não precisa enviar e-mail.</span></li>
+      <li><span class="pin">3</span><span>Não combina. Pedido a mais é motivo para recusar.</span></li>
     </ol>
   </figure>
 </section>
 
 <section class="step" data-kind="aplicacao">
   <h2><span class="n">3</span>Todo gasto tem teto</h2>
-  <p>Um agente pode repetir uma tarefa sem parar e gastar crêÂ©dito em cada volta. VocêÂª sêÂ³ descobre quando a fatura chega.</p>
-  <p data-ex="contador">O Marcos deixou um agente conferindo documentos durante a noite. Um arquivo com defeito fez o agente tentar de novo, vêÂ¡rias vezes. Com teto, o prejuêÂ­zo parou no limite do mêÂªs.</p>
+  <p>Um agente pode repetir uma tarefa sem parar e gastar crédito em cada volta. Você só descobre quando a fatura chega.</p>
+  <p data-ex="contador">O Marcos deixou um agente conferindo documentos durante a noite. Um arquivo com defeito fez o agente tentar de novo, várias vezes. Com teto, o prejuízo parou no limite do mês.</p>
   <figure class="largo">
     <div class="lado">
-      <div class="antes"><span class="rot">Sem teto</span><p>Conta de IA ligada ao cartêÂ£o, sem limite mensal.</p><p>Um agente preso em repetiêÂ§êÂ£o gasta atêÂ© alguêÂ©m notar a fatura.</p></div>
-      <div class="depois"><span class="rot">Com teto</span><p>Limite mensal definido na conta e aviso por e-mail ao chegar em metade.</p><p>O pior caso êÂ© conhecido antes de acontecer.</p></div>
+      <div class="antes"><span class="rot">Sem teto</span><p>Conta de IA ligada ao cartão, sem limite mensal.</p><p>Um agente preso em repetição gasta até alguém notar a fatura.</p></div>
+      <div class="depois"><span class="rot">Com teto</span><p>Limite mensal definido na conta e aviso por e-mail ao chegar em metade.</p><p>O pior caso é conhecido antes de acontecer.</p></div>
     </div>
-    <figcaption>Procure por "limite de gasto" ou "orêÂ§amento" nas configuraêÂ§êÂµes da conta.</figcaption>
+    <figcaption>Procure por "limite de gasto" ou "orçamento" nas configurações da conta.</figcaption>
   </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, êÂ© normal</span>NêÂ£o achou onde pêÂ´r limite? Use um plano de valor fixo ou um cartêÂ£o virtual com limite baixo sêÂ³ para a IA. Resolve o mesmo problema.</p></div>
+  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Não achou onde pôr limite? Use um plano de valor fixo ou um cartão virtual com limite baixo só para a IA. Resolve o mesmo problema.</p></div>
 </section>
 
 <section class="step" data-kind="aplicacao">
-  <h2><span class="n">4</span>Dado de cliente: sêÂ³ o necessêÂ¡rio</h2>
-  <p>A <span class="gterm" data-def="a lei brasileira de proteêÂ§êÂ£o de dados pessoais. Ela exige cuidado com nome, documento e, mais ainda, com dados de saêÂºde, como os da ficha de uma paciente ou a declaraêÂ§êÂ£o de um cliente.">LGPD</span> vale tambêÂ©m quando quem lêÂª os dados êÂ© uma IA. A regra prêÂ¡tica: mande sêÂ³ o que a tarefa precisa e troque nomes por cêÂ³digos.</p>
-  <p data-ex="dona de clêÂ­nica">A Renata queria que a IA organizasse os retornos da semana. Veja o que ela mandou na primeira vez e na segunda.</p>
+  <h2><span class="n">4</span>Dado de cliente: só o necessário</h2>
+  <p>A <span class="gterm" data-def="a lei brasileira de proteção de dados pessoais. Ela exige cuidado com nome, documento e, mais ainda, com dados de saúde, como os da ficha de uma paciente ou a declaração de um cliente.">LGPD</span> vale também quando quem lê os dados é uma IA. A regra prática: mande só o que a tarefa precisa e troque nomes por códigos.</p>
+  <p data-ex="dona de clínica">A Renata queria que a IA organizasse os retornos da semana. Veja o que ela mandou na primeira vez e na segunda.</p>
   <figure class="largo">
     <div class="lado">
-      <div class="antes"><span class="rot">Com tudo</span><p>"Maria Souza, CPF, telefone, procedimento, alergia a anestêÂ©sico, valor pago."</p><p>Dado de saêÂºde e documento indo para fora sem necessidade.</p></div>
-      <div class="depois"><span class="rot">SêÂ³ o necessêÂ¡rio</span><p>"Paciente A, procedimento, data do retorno."</p><p>A IA organiza a semana igual. Os nomes ficam na clêÂ­nica.</p></div>
+      <div class="antes"><span class="rot">Com tudo</span><p>"Maria Souza, CPF, telefone, procedimento, alergia a anestésico, valor pago."</p><p>Dado de saúde e documento indo para fora sem necessidade.</p></div>
+      <div class="depois"><span class="rot">Só o necessário</span><p>"Paciente A, procedimento, data do retorno."</p><p>A IA organiza a semana igual. Os nomes ficam na clínica.</p></div>
     </div>
   </figure>
 </section>
@@ -121,17 +93,17 @@
   <p class="pk">Pratique agora <span class="pcount">0/4</span></p>
   <h3 class="ph">Feche as quatro portas</h3>
   <p class="pgoal">Pronto quando as quatro caixas estiverem marcadas. Cerca de 10 minutos, no computador ou no celular.</p>
-  <p class="psafe">VocêÂª sêÂ³ vai revisar e cortar, sem criar nada novo. Se uma configuraêÂ§êÂ£o nêÂ£o existir no seu aplicativo, anote "nêÂ£o tem" e passe para a prêÂ³xima.</p>
+  <p class="psafe">Você só vai revisar e cortar, sem criar nada novo. Se uma configuração não existir no seu aplicativo, anote "não tem" e passe para a próxima.</p>
   <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>No histêÂ³rico do chat, procure por "senha". Apague as conversas em que alguma apareceu e troque essa senha no serviêÂ§o.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Abra a lista de extensêÂµes e conexêÂµes. Desligue o que vocêÂª nêÂ£o usou no êÂºltimo mêÂªs.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="1"> <span>No histórico do chat, procure por "senha". Apague as conversas em que alguma apareceu e troque essa senha no serviço.</span></label></li>
+    <li><label><input type="checkbox" data-ptask="2"> <span>Abra a lista de extensões e conexões. Desligue o que você não usou no último mês.</span></label></li>
     <li><label><input type="checkbox" data-ptask="3"> <span>Na conta de IA, defina um limite de gasto mensal ou anote o limite do seu plano.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="4"> <span>Escreva nas instruêÂ§êÂµes do assistente: "Nunca peêÂ§a nem guarde nome completo, documento ou dado de saêÂºde de cliente."</span></label></li>
+    <li><label><input type="checkbox" data-ptask="4"> <span>Escreva nas instruções do assistente: "Nunca peça nem guarde nome completo, documento ou dado de saúde de cliente."</span></label></li>
   </ol>
   <details class="mais"><summary>Como o Marcos preencheu</summary>
-    <p>Achou duas conversas com senha e apagou. Desligou uma conexêÂ£o com uma planilha antiga. PêÂ´s limite mensal na conta. Colou a regra de dados nas instruêÂ§êÂµes.</p>
+    <p>Achou duas conversas com senha e apagou. Desligou uma conexão com uma planilha antiga. Pôs limite mensal na conta. Colou a regra de dados nas instruções.</p>
   </details>
-  <p class="pdone">VocêÂª fechou as portas por onde entra a maior parte dos problemas do dia a dia.</p>
+  <p class="pdone">Você fechou as portas por onde entra a maior parte dos problemas do dia a dia.</p>
 </section>
 
 <div class="fecho">
@@ -139,27 +111,27 @@
     <p class="k">Cola da aula</p>
     <h3>Quatro portas</h3>
     <ol>
-      <li><span><b>Senha</b>quem digita êÂ© vocêÂª, nunca a conversa.</span></li>
-      <li><span><b>ExtensêÂ£o</b>o que ela pede tem de combinar com o que ela promete.</span></li>
-      <li><span><b>Teto e dados</b>limite de gasto e sêÂ³ o dado necessêÂ¡rio, sem nome.</span></li>
+      <li><span><b>Senha</b>quem digita é você, nunca a conversa.</span></li>
+      <li><span><b>Extensão</b>o que ela pede tem de combinar com o que ela promete.</span></li>
+      <li><span><b>Teto e dados</b>limite de gasto e só o dado necessário, sem nome.</span></li>
     </ol>
   </div>
   <div class="next-action">
-    <p class="nak">Seu prêÂ³ximo passo</p>
-    <p class="na-win">VocêÂª jêÂ¡ sabe fechar as falhas mais comuns sem precisar de ninguêÂ©m têÂ©cnico.</p>
-    <p class="na-action">Nesta semana, abra tambêÂ©m o aplicativo de IA do celular e confira as conexêÂµes dele, que podem ser diferentes das do computador.</p>
-    <p class="na-hook">Na prêÂ³xima aula: o agente estêÂ¡ ligado. Como saber se funcionou, e provar que estava sob controle?</p>
+    <p class="nak">Seu próximo passo</p>
+    <p class="na-win">Você já sabe fechar as falhas mais comuns sem precisar de ninguém técnico.</p>
+    <p class="na-action">Nesta semana, abra também o aplicativo de IA do celular e confira as conexões dele, que podem ser diferentes das do computador.</p>
+    <p class="na-hook">Na próxima aula: o agente está ligado. Como saber se funcionou, e provar que estava sob controle?</p>
   </div>
 </div>
-<nav class="lnav"><a href="#aula-4">ê¢â Â aula anterior</a><a class="next" href="#aula-6">prêÂ³xima aula ê¢â â</a></nav>
-<p class="aula-pe">Aula 5 êÂ· Agente sob controle v6.2 êÂ· ARCKHÉ AI</p>
+<nav class="lnav"><a href="#aula-4">← aula anterior</a><a class="next" href="#aula-6">próxima aula →</a></nav>
+<p class="aula-pe">Aula 5 · Agente sob controle v6.2 · ARCKHÉ AI.CLUB</p>
 </div>
 <script type="application/json" id="cards-5">
 [
-  {"front":"O agente pede a senha do banco para \"conferir um lanêÂ§amento\". O que vocêÂª faz?","back":"NêÂ£o passa a senha. VocêÂª entra, confere, e pede êÂ  IA sêÂ³ a orientaêÂ§êÂ£o."},
-  {"front":"Uma extensêÂ£o de agenda pede para ler todos os seus e-mails. Aceita?","back":"NêÂ£o. O pedido nêÂ£o combina com a promessa. PermissêÂ£o a mais êÂ© motivo para recusar."},
-  {"front":"Como pedir êÂ  IA para organizar retornos de pacientes sem expor quem sêÂ£o?","back":"Trocando nomes por cêÂ³digos e mandando sêÂ³ procedimento e data."},
-  {"front":"Por que um limite de gasto ajuda mesmo quando vocêÂª confia no agente?","back":"Porque erro de repetiêÂ§êÂ£o acontece sem mêÂ¡ intenêÂ§êÂ£o. O teto define o pior caso antes."}
+  {"front":"O agente pede a senha do banco para \"conferir um lançamento\". O que você faz?","back":"Não passa a senha. Você entra, confere, e pede à IA só a orientação."},
+  {"front":"Uma extensão de agenda pede para ler todos os seus e-mails. Aceita?","back":"Não. O pedido não combina com a promessa. Permissão a mais é motivo para recusar."},
+  {"front":"Como pedir à IA para organizar retornos de pacientes sem expor quem são?","back":"Trocando nomes por códigos e mandando só procedimento e data."},
+  {"front":"Por que um limite de gasto ajuda mesmo quando você confia no agente?","back":"Porque erro de repetição acontece sem má intenção. O teto define o pior caso antes."}
 ]
 </script>
 </section>

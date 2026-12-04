@@ -11,14 +11,14 @@ Curso ARCKHÉ AI (formato v6.2, iniciante, 5 módulos, 6 aulas de ~15 min) para 
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/cursos/302-agente-sob-controle-v6-2-use-agentes-de-ia-sem-se-queimar/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/cursos/302-agente-sob-controle-v6-2-use-agentes-de-ia-sem-se-queimar/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle/)
 <!-- /arckhe-backlink:v1 -->

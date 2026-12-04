@@ -1,11 +1,11 @@
-ï»¿# CLAUDE.md ê¢â¬â curso-agente-sob-controle
+ï»¿# CLAUDE.md — curso-agente-sob-controle
 
-Curso "Agente sob controle v6.2" no formato `formato-curso-v6` (perfil iniciante, com `modulos`). SêÂ³ PT.
+Curso "Agente sob controle v6.2" no formato `formato-curso-v6` (perfil iniciante, com `modulos`). Só PT.
 
-- Editar sêÂ³ `aulas/aula-N.html`, `curso.json` e `landing.html`; `curso.html` êÂ© montado: `python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py .`
-- PortêÂ£o: `auditar-curso.cjs` (toda aula ê¢â°Â¥9) + `testar-motor.cjs` + leitor simulado (`context/leitor-simulado.md`).
-- Regra do dono: **nêÂ£o citar fontes, autores nem vêÂ­deos de terceiros** no curso.
-- Cenas: flux2-klein local (`context/gerar-cenas.sh`). Sem API externa sem autorizaêÂ§êÂ£o explêÂ­cita.
+- Editar só `aulas/aula-N.html`, `curso.json` e `landing.html`; `curso.html` é montado: `python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py .`
+- Portão: `auditar-curso.cjs` (toda aula ≥9) + `testar-motor.cjs` + leitor simulado (`context/leitor-simulado.md`).
+- Regra do dono: **não citar fontes, autores nem vídeos de terceiros** no curso.
+- Cenas: flux2-klein local (`context/gerar-cenas.sh`). Sem API externa sem autorização explícita.
 - Conta git: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Self-learning
