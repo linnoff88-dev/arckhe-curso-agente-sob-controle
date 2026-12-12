@@ -7,7 +7,7 @@
   "lead": "Escolha o problema certo, decida o que o agente pode tocar, feche as portas que quase ninguém vê e meça se deu certo. Você sai com a ficha do agente pronta para o seu negócio.",
   "imagem_trilha": "assets/img/trilha.webp",
   "alt_trilha": "A dona de uma clínica e um contador revisam juntos uma lista impressa, com uma caneta, ao lado de um notebook aberto.",
-  "rodape": "Agente sob controle v6.2 · ARCKHê AI · <a href=\"landing.html\">sobre o curso</a>",
+  "rodape": "Agente sob controle v6.2 · ARCKHÉ AI · <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "modulos": [
     { "titulo": "Módulo 1 · Por que agora", "resumo": "O assistente que responde virou agente que age.", "aulas": [1] },
